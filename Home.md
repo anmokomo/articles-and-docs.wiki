@@ -14,6 +14,9 @@ Fixing tags: https://blog.sidmitra.com/how-to-rename-a-tag-already-pushed-to-a-r
 ### npm
 Remember to 'npm install' after cloning a new project...otherwise node_modules doesn't exist and 'npm start' won't work
 
+### React
+[Avoid empty divs with React.Fragment](https://www.youtube.com/watch?v=C_NuZWnh7Hw)
+
 ## SuperCollider
 This guy is awesome: https://www.youtube.com/user/elifieldsteel
 SuperCollider with hardware: https://learn.bela.io/using-bela/languages/supercollider/
