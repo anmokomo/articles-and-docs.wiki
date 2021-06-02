@@ -18,6 +18,9 @@ Fixing tags: https://blog.sidmitra.com/how-to-rename-a-tag-already-pushed-to-a-r
 ### React
 [Avoid empty divs with React.Fragment](https://www.youtube.com/watch?v=C_NuZWnh7Hw)
 
+## macOS
+### [Install Homebrew](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-homebrew-on-macos)
+
 ## SuperCollider
 This guy is awesome: https://www.youtube.com/user/elifieldsteel
 SuperCollider with hardware: https://learn.bela.io/using-bela/languages/supercollider/
